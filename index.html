@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#175b9c">
+  <meta name="description" content="杭州医学院校园理疗预约与排班管理系统交互原型">
+  <title>杭州医学院 · 校园理疗</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='14' fill='%23175b9c'/%3E%3Cpath d='M20 10h8v10h10v8H28v10h-8V28H10v-8h10z' fill='%23e7f1fc'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="domain.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="studio-header">
+    <a class="brand" href="#" data-action="home"><span class="brand-symbol">✚</span><span>杭州医学院 <i> / </i> 校园理疗<small>HANGZHOU MEDICAL COLLEGE</small></span></a>
+    <div class="role-switch" id="desktop-roles" aria-label="切换演示角色"></div>
+    <span class="prototype-label"><span></span> 交互原型 <b>V1.0</b></span>
+  </header>
+  <main class="studio">
+    <aside class="intro-panel">
+      <div class="eyebrow"><span></span> CARE, CLOSE TO YOU</div>
+      <h1>让每一份关怀，<br>在校园里<em>发生。</em></h1>
+      <p class="intro-copy">把预约交给指尖，把时间留给健康。<br>专属于杭医师生的理疗服务空间。</p>
+      <div class="intro-rule"></div>
+      <div id="journey"></div>
+      <div class="studio-note"><span class="tiny-plus">✚</span><p>用心照顾，每一个你<small>师生预约 · 治疗师排班 · 服务协同</small></p></div>
+    </aside>
+    <section class="preview-column" aria-label="手机小程序预览">
+      <div class="phone-caption"><span>MINI PROGRAM PREVIEW</span><span class="live-dot">可交互预览</span></div>
+      <div class="phone">
+        <div class="status-bar"><span>9:41</span><span class="island"></span><span class="phone-signals">▮▮▮ <svg width="15" height="12" viewBox="0 0 20 14"><path d="M1 4q9-7 18 0M4 7q6-5 12 0M7 10q3-2 6 0" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="13" r="1"/></svg> ▰</span></div>
+        <header class="app-bar"><div id="app-title"></div><button class="mini-capsule" data-action="mini-menu" aria-label="小程序菜单">••• <span></span> ⦿</button></header>
+        <div id="screen" class="screen"></div>
+        <nav id="bottom-nav" class="bottom-nav" aria-label="小程序主导航"></nav>
+        <div class="home-indicator"></div>
+        <div id="overlay-root"></div>
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
+      </div>
+      <div class="preview-footer"><span>点击屏幕内的按钮，即可开始体验</span><button data-action="reset">重置演示</button></div>
+    </section>
+    <aside class="context-panel" id="context-panel"></aside>
+  </main>
+  <footer class="studio-footer"><span>杭州医学院校园理疗预约与排班管理系统</span><span>演示数据 · 演示时间 2026.12.01 09:30（北京时间）</span></footer>
+</body>
+</html>
